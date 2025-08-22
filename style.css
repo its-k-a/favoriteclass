@@ -1,0 +1,73 @@
+/* Reset default styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+/* Header styles */
+header {
+    background-color: #000;
+    color: darkorchid;
+    padding: 21px;
+    text-align: center;
+
+h1, h2, h3 {
+    font-family: "Gotham Bold", sans-serif;
+    color: darkorchid;
+}
+
+/* Navigation styles */
+    nav {
+        background-color: #543366;
+        padding: 10px 0; /
+    }
+
+
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+nav li {
+    margin: 0 15px;
+}
+
+/* Link styles */
+    a {
+        color: #fff;
+        text-decoration: none;
+        padding: 5px 10px;
+        display: block;
+    }
+
+    a:hover {
+        background-color: #555;
+        border-radius: 5px;
+    }
+
+/* Main content styles */
+    main {
+        padding: 20px;
+    }
+
+/* Section styles */
+    section {
+        margin-bottom: 30px;
+    }
+
+/* Paragraph styles */
+    p {
+        color: lightsalmon;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+/* Footer styles */
+    footer {
+        background-color: #f0f0f0;
+        text-align: center;
+        padding: 10px;
+        color: #666;
+    }
